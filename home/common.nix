@@ -120,7 +120,6 @@ in
         ghq
         git
         gnumake
-        gnupg
         graphviz
         imagemagick
         intelephense

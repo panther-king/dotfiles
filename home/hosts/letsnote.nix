@@ -50,6 +50,22 @@
   # Wayland 用の Emacs を利用する
   my.emacs.package = pkgs.emacs31-pgtk;
 
+  # Git の commit は PGP で署名する
+  programs.git = {
+    signing = {
+      format = "openpgp";
+      key = "13AE25E4589C708C675F119DBF8B73A1EDE8D8D7";
+      signByDefault = true;
+    };
+  };
+  programs.gpg.enable = true;
+  services.gpg-agent = {
+    defaultCacheTtl = 3600;
+    enable = true;
+    maxCacheTtl = 28800;
+    pinentry.package = pkgs.pinentry-gnome3;
+  };
+
   # デスクトップ通知
   services.mako = {
     enable = true;
