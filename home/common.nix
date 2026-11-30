@@ -128,6 +128,7 @@ in
         just
         just-lsp
         killall
+        leaf-markdown-viewer
         man-pages
         man-pages-posix
         mermaid-cli
