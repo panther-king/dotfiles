@@ -158,7 +158,7 @@ in
         shellcheck
         skim
         socat # Claude Code サンドボックス用
-        sourceHighlight
+        source-highlight
         taplo # TOML LSP
         tig
         tmux
@@ -191,7 +191,7 @@ in
       # 照合順序は常にバイト単位
       LC_COLLATE = "C";
       LESS = "-R ";
-      LESSOPEN = "| ${pkgs.sourceHighlight}/bin/source-highlight-esc.sh %s";
+      LESSOPEN = "| ${pkgs.source-highlight}/bin/source-highlight-esc.sh %s";
       SKIM_DEFAULT_OPTIONS =
         "--color="
         + builtins.concatStringsSep "," [

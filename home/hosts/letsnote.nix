@@ -27,7 +27,7 @@
     fuzzel # アプリケーションランチャー
     imv # 画像ビューワー
     iw
-    libreoffice-fresh
+    libreoffice
     meld
     nemo
     networkmanagerapplet
