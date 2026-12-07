@@ -20,6 +20,7 @@
 
   # デスクトップ環境のみで利用するパッケージ
   home.packages = with pkgs; [
+    antigravity-cli
     brightnessctl
     cliphist
     dbeaver-bin
