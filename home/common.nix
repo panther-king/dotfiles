@@ -132,7 +132,6 @@ in
         man-pages
         man-pages-posix
         mermaid-cli
-        mise
         nh # nix cli helper
         nixd # nix LSP
         nixfmt
@@ -218,13 +217,6 @@ in
       themes."Catppuccin Mocha".src = pkgs.catppuccin-bat;
     };
 
-    programs.direnv = {
-      enable = true;
-      enableZshIntegration = true;
-      mise.enable = true;
-      nix-direnv.enable = true;
-    };
-
     programs.git = {
       enable = true;
       settings = {
@@ -255,6 +247,11 @@ in
           "${pkgs.catppuccin-delta}"
         ];
       };
+    };
+
+    programs.mise = {
+      enable = true;
+      enableZshIntegration = true;
     };
 
     programs.zsh = {
