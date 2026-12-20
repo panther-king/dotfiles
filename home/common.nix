@@ -158,6 +158,7 @@ in
         skim
         socat # Claude Code サンドボックス用
         source-highlight
+        sqlite
         taplo # TOML LSP
         tig
         tmux

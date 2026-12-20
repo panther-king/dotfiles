@@ -34,6 +34,7 @@
     networkmanagerapplet
     nwg-look # GTK ルック & フィール設定
     skktools
+    sqlitebrowser
     swaybg # 壁紙管理
     swaylock # スクリーンロック
     tabularis # DB クライアントツール
